@@ -18,6 +18,8 @@ const state = {
   targetOffset: 0,
   currentOffset: 0,
   detailOpen: false,
+  touchStartX: 0,
+  touchCurrentX: 0,
 };
 
 function toggleInfoPanel(isOpen) {
@@ -96,6 +98,10 @@ function updateByPointer(clientX) {
   setActiveCard(index);
 }
 
+function isMobileViewport() {
+  return window.innerWidth <= 640;
+}
+
 infoOpenButton.addEventListener("click", () => toggleInfoPanel(true));
 infoCloseButtons.forEach((button) => {
   button.addEventListener("click", () => toggleInfoPanel(false));
@@ -137,21 +143,48 @@ scrollButtons.forEach((button) => {
 });
 
 galleryFrame.addEventListener("mousemove", (event) => {
+  if (isMobileViewport()) return;
   updateByPointer(event.clientX);
 });
 
 galleryFrame.addEventListener("mouseenter", (event) => {
+  if (isMobileViewport()) return;
   updateByPointer(event.clientX);
 });
 
 galleryFrame.addEventListener("touchstart", (event) => {
   const touch = event.touches[0];
-  if (touch) updateByPointer(touch.clientX);
+  if (!touch) return;
+
+  state.touchStartX = touch.clientX;
+  state.touchCurrentX = touch.clientX;
 });
 
 galleryFrame.addEventListener("touchmove", (event) => {
   const touch = event.touches[0];
-  if (touch) updateByPointer(touch.clientX);
+  if (!touch) return;
+
+  state.touchCurrentX = touch.clientX;
+
+  if (!isMobileViewport()) {
+    updateByPointer(touch.clientX);
+  }
+});
+
+galleryFrame.addEventListener("touchend", () => {
+  if (!isMobileViewport()) return;
+
+  const deltaX = state.touchCurrentX - state.touchStartX;
+  const threshold = 36;
+
+  if (Math.abs(deltaX) < threshold) return;
+
+  if (deltaX < 0) {
+    setActiveCard(state.activeIndex + 1);
+    return;
+  }
+
+  setActiveCard(state.activeIndex - 1);
 });
 
 cards.forEach((card, index) => {

@@ -798,23 +798,30 @@ a {
   }
 
   .topbar {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 1fr 1fr;
     grid-template-areas:
-      "left right"
-      "title title";
+      "title title"
+      "left right";
+    row-gap: 10px;
   }
 
   .nav-trigger {
     grid-area: left;
+    justify-self: start;
   }
 
   .top-tabs {
     grid-area: right;
+    justify-self: end;
+  }
+
+  .site-title-button {
+    grid-area: title;
+    justify-self: center;
   }
 
   .site-title {
-    grid-area: title;
-    text-align: left;
+    text-align: center;
   }
 
   .section-heading {
@@ -846,6 +853,11 @@ a {
 }
 
 @media (max-width: 640px) {
+  :root {
+    --card-w: 56px;
+    --card-active: min(82vw, 360px);
+  }
+
   .page-shell {
     padding-inline: 8px;
   }
@@ -862,6 +874,12 @@ a {
   .drawing-card {
     height: 380px;
     border-radius: 0;
+  }
+
+  .gallery-frame::before {
+    background:
+      linear-gradient(90deg, rgba(255, 255, 255, 0.95), transparent 4%, transparent 96%, rgba(255, 255, 255, 0.95)),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.18), transparent);
   }
 
   .card-meta {
