@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drawing Book</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <button
+          class="nav-trigger"
+          type="button"
+          aria-expanded="false"
+          aria-controls="info-panel"
+          data-open-info
+        >
+          Info
+        </button>
+        <button class="site-title-button" type="button" data-scroll-to="gallery">
+          <h1 class="site-title">drawing book</h1>
+        </button>
+        <nav class="top-tabs" aria-label="Primary">
+          <button class="tab" type="button" data-scroll-to="shop">
+            shop
+          </button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero-gallery" id="gallery">
+          <div class="section-heading">
+            <p class="section-kicker">Word Cards</p>
+            <p class="section-note">move your hands</p>
+          </div>
+
+          <div class="gallery-frame" data-gallery-frame>
+            <div class="card-track" data-card-track>
+              <article class="drawing-card is-active" data-card tabindex="0" role="button" aria-label="Open Berry Rope">
+                <div class="card-art" style="background-image: url('./img/img01.JPG')"></div>
+                <div class="card-meta">
+                  <p class="card-sticker-title">Berry Rope</p>
+                  <div class="card-sticker-grid">
+                    <span>code</span>
+                    <span>origin</span>
+                    <span>unit</span>
+                  </div>
+                  <div class="card-sticker-bottom">
+                    <div class="card-barcode" aria-hidden="true"></div>
+                    <div class="card-price-wrap">
+                      <p class="card-index">01</p>
+                      <h2>$12</h2>
+                    </div>
+                  </div>
+                </div>
+                <p class="card-description">Three blueberry buddies tangle up in a jump-rope game midair.</p>
+              </article>
+              <article class="drawing-card" data-card tabindex="0" role="button" aria-label="Open Berry Swing">
+                <div class="card-art" style="background-image: url('./img/img02.JPG')"></div>
+                <div class="card-meta">
+                  <p class="card-sticker-title">Berry Swing</p>
+                  <div class="card-sticker-grid">
+                    <span>code</span>
+                    <span>origin</span>
+                    <span>unit</span>
+                  </div>
+                  <div class="card-sticker-bottom">
+                    <div class="card-barcode" aria-hidden="true"></div>
+                    <div class="card-price-wrap">
+                      <p class="card-index">02</p>
+                      <h2>$14</h2>
+                    </div>
+                  </div>
+                </div>
+                <p class="card-description">A raspberry character drifts on a twig swing with a soft pink trail.</p>
+              </article>
+              <article class="drawing-card" data-card tabindex="0" role="button" aria-label="Open Carrot Break">
+                <div class="card-art" style="background-image: url('./img/img03.JPG')"></div>
+                <div class="card-meta">
+                  <p class="card-sticker-title">Carrot Break</p>
+                  <div class="card-sticker-grid">
+                    <span>code</span>
+                    <span>origin</span>
+                    <span>unit</span>
+                  </div>
+                  <div class="card-sticker-bottom">
+                    <div class="card-barcode" aria-hidden="true"></div>
+                    <div class="card-price-wrap">
+                      <p class="card-index">03</p>
+                      <h2>$16</h2>
+                    </div>
+                  </div>
+                </div>
+                <p class="card-description">A sharp carrot figure lounges in heels and claims the whole scene.</p>
+              </article>
+              <article class="drawing-card" data-card tabindex="0" role="button" aria-label="Open Hot Pair">
+                <div class="card-art" style="background-image: url('./img/img04.JPG')"></div>
+                <div class="card-meta">
+                  <p class="card-sticker-title">Hot Pair</p>
+                  <div class="card-sticker-grid">
+                    <span>code</span>
+                    <span>origin</span>
+                    <span>unit</span>
+                  </div>
+                  <div class="card-sticker-bottom">
+                    <div class="card-barcode" aria-hidden="true"></div>
+                    <div class="card-price-wrap">
+                      <p class="card-index">04</p>
+                      <h2>$18</h2>
+                    </div>
+                  </div>
+                </div>
+                <p class="card-description">Two chili peppers lock hands and spark a tiny flame between them.</p>
+              </article>
+              <article class="drawing-card" data-card tabindex="0" role="button" aria-label="Open Lemon Beat">
+                <div class="card-art" style="background-image: url('./img/img05.JPG')"></div>
+                <div class="card-meta">
+                  <p class="card-sticker-title">Lemon Beat</p>
+                  <div class="card-sticker-grid">
+                    <span>code</span>
+                    <span>origin</span>
+                    <span>unit</span>
+                  </div>
+                  <div class="card-sticker-bottom">
+                    <div class="card-barcode" aria-hidden="true"></div>
+                    <div class="card-price-wrap">
+                      <p class="card-index">05</p>
+                      <h2>$11</h2>
+                    </div>
+                  </div>
+                </div>
+                <p class="card-description">A lemon in oversized headphones stomps forward to its own rhythm.</p>
+              </article>
+              <article class="drawing-card" data-card tabindex="0" role="button" aria-label="Open Orange Nest">
+                <div class="card-art" style="background-image: url('./img/img06.JPG')"></div>
+                <div class="card-meta">
+                  <p class="card-sticker-title">Orange Nest</p>
+                  <div class="card-sticker-grid">
+                    <span>code</span>
+                    <span>origin</span>
+                    <span>unit</span>
+                  </div>
+                  <div class="card-sticker-bottom">
+                    <div class="card-barcode" aria-hidden="true"></div>
+                    <div class="card-price-wrap">
+                      <p class="card-index">06</p>
+                      <h2>$13</h2>
+                    </div>
+                  </div>
+                </div>
+                <p class="card-description">A peeled orange settles into its own rind like a glowing nest.</p>
+              </article>
+              <article class="drawing-card" data-card tabindex="0" role="button" aria-label="Open Cloud Broccoli">
+                <div class="card-art" style="background-image: url('./img/img07.JPG')"></div>
+                <div class="card-meta">
+                  <p class="card-sticker-title">Cloud Broccoli</p>
+                  <div class="card-sticker-grid">
+                    <span>code</span>
+                    <span>origin</span>
+                    <span>unit</span>
+                  </div>
+                  <div class="card-sticker-bottom">
+                    <div class="card-barcode" aria-hidden="true"></div>
+                    <div class="card-price-wrap">
+                      <p class="card-index">07</p>
+                      <h2>$10</h2>
+                    </div>
+                  </div>
+                </div>
+                <p class="card-description">A fluffy broccoli character lifts its hands under a field of sparkling leaves.</p>
+              </article>
+              <article class="drawing-card" data-card tabindex="0" role="button" aria-label="Open Artichoke Run">
+                <div class="card-art" style="background-image: url('./img/img08.JPG')"></div>
+                <div class="card-meta">
+                  <p class="card-sticker-title">Artichoke Run</p>
+                  <div class="card-sticker-grid">
+                    <span>code</span>
+                    <span>origin</span>
+                    <span>unit</span>
+                  </div>
+                  <div class="card-sticker-bottom">
+                    <div class="card-barcode" aria-hidden="true"></div>
+                    <div class="card-price-wrap">
+                      <p class="card-index">08</p>
+                      <h2>$15</h2>
+                    </div>
+                  </div>
+                </div>
+                <p class="card-description">An artichoke with bright steps hustles forward, wobbling as it goes.</p>
+              </article>
+              <article class="drawing-card" data-card tabindex="0" role="button" aria-label="Open Durian Mood">
+                <div class="card-art" style="background-image: url('./img/img09.JPG')"></div>
+                <div class="card-meta">
+                  <p class="card-sticker-title">Durian Mood</p>
+                  <div class="card-sticker-grid">
+                    <span>code</span>
+                    <span>origin</span>
+                    <span>unit</span>
+                  </div>
+                  <div class="card-sticker-bottom">
+                    <div class="card-barcode" aria-hidden="true"></div>
+                    <div class="card-price-wrap">
+                      <p class="card-index">09</p>
+                      <h2>$20</h2>
+                    </div>
+                  </div>
+                </div>
+                <p class="card-description">A durian character squares up with a grumpy face and a pink burst.</p>
+              </article>
+              <article class="drawing-card" data-card tabindex="0" role="button" aria-label="Open Fig Pose">
+                <div class="card-art" style="background-image: url('./img/img10.JPG')"></div>
+                <div class="card-meta">
+                  <p class="card-sticker-title">Fig Pose</p>
+                  <div class="card-sticker-grid">
+                    <span>code</span>
+                    <span>origin</span>
+                    <span>unit</span>
+                  </div>
+                  <div class="card-sticker-bottom">
+                    <div class="card-barcode" aria-hidden="true"></div>
+                    <div class="card-price-wrap">
+                      <p class="card-index">10</p>
+                      <h2>$17</h2>
+                    </div>
+                  </div>
+                </div>
+                <p class="card-description">A fig in sunglasses strikes a playful pose on broad tropical leaves.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="shop-section" id="shop">
+          <div class="section-heading">
+            <p class="section-kicker">Shop</p>
+            <p class="section-note">Selected editions and printed pieces available to collect.</p>
+          </div>
+
+          <div class="shop-grid">
+            <article class="shop-card">
+              <div class="shop-image sticker-shape-01" style="background-image: url('./shop/0035738920_10.jpg')"></div>
+              <div class="shop-copy">
+                <p class="shop-type">artist print</p>
+                <h2>Berry Rope Print</h2>
+                <p class="shop-description">
+                  Giclee print on textured paper. Signed open edition, made for bright walls and playful corners.
+                </p>
+                <div class="shop-meta">
+                  <span>210 x 210 mm</span>
+                  <strong>$45</strong>
+                </div>
+                <a class="shop-link" href="mailto:jychoioioi@gmail.com?subject=Order%20Inquiry%20-%20Berry%20Rope%20Print">
+                  inquire to buy
+                </a>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <div class="shop-image sticker-shape-02" style="background-image: url('./shop/0040065734_10.jpg')"></div>
+              <div class="shop-copy">
+                <p class="shop-type">sticker pack</p>
+                <h2>Hot Pair Sticker Set</h2>
+                <p class="shop-description">
+                  A small set of die-cut character stickers for notebooks, packaging, and shared mail.
+                </p>
+                <div class="shop-meta">
+                  <span>set of 5</span>
+                  <strong>$18</strong>
+                </div>
+                <a class="shop-link" href="mailto:jychoioioi@gmail.com?subject=Order%20Inquiry%20-%20Hot%20Pair%20Sticker%20Set">
+                  inquire to buy
+                </a>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <div class="shop-image sticker-shape-03" style="background-image: url('./shop/a2924328573_16.jpg')"></div>
+              <div class="shop-copy">
+                <p class="shop-type">mini zine</p>
+                <h2>Fig Pose Zine</h2>
+                <p class="shop-description">
+                  A folded mini publication gathering fruit characters, sketch fragments, and color notes.
+                </p>
+                <div class="shop-meta">
+                  <span>24 pages</span>
+                  <strong>$22</strong>
+                </div>
+                <a class="shop-link" href="mailto:jychoioioi@gmail.com?subject=Order%20Inquiry%20-%20Fig%20Pose%20Zine">
+                  inquire to buy
+                </a>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <div class="shop-image sticker-shape-04" style="background-image: url('./shop/3%20%E1%84%87%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A1%E1%84%87%E1%85%A9%E1%86%AB.jpg')"></div>
+              <div class="shop-copy">
+                <p class="shop-type">postcard set</p>
+                <h2>Fruit Parade Cards</h2>
+                <p class="shop-description">
+                  A postcard bundle for pinboards and letters, printed with bright character studies.
+                </p>
+                <div class="shop-meta">
+                  <span>set of 6</span>
+                  <strong>$20</strong>
+                </div>
+                <a class="shop-link" href="mailto:jychoioioi@gmail.com?subject=Order%20Inquiry%20-%20Fruit%20Parade%20Cards">
+                  inquire to buy
+                </a>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <div class="shop-image sticker-shape-05" style="background-image: url('./shop/%E1%84%8E%E1%85%A5%E1%86%BC%E1%84%83%E1%85%A9%E1%86%BC%E1%84%80%E1%85%B5.jpeg')"></div>
+              <div class="shop-copy">
+                <p class="shop-type">risograph print</p>
+                <h2>Cheongdonggi Edition</h2>
+                <p class="shop-description">
+                  A layered print with saturated inks and a slightly off-register texture.
+                </p>
+                <div class="shop-meta">
+                  <span>A4 edition</span>
+                  <strong>$38</strong>
+                </div>
+                <a class="shop-link" href="mailto:jychoioioi@gmail.com?subject=Order%20Inquiry%20-%20Cheongdonggi%20Edition">
+                  inquire to buy
+                </a>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <div class="shop-image sticker-shape-06" style="background-image: url('./shop/%E1%84%83%E1%85%A1%E1%84%8B%E1%85%AE%E1%86%AB%E1%84%85%E1%85%A9%E1%84%83%E1%85%B3.jpeg')"></div>
+              <div class="shop-copy">
+                <p class="shop-type">poster</p>
+                <h2>Downloaded Poster</h2>
+                <p class="shop-description">
+                  A larger wall poster version for studio spaces, book fairs, and exhibition corners.
+                </p>
+                <div class="shop-meta">
+                  <span>A3 poster</span>
+                  <strong>$30</strong>
+                </div>
+                <a class="shop-link" href="mailto:jychoioioi@gmail.com?subject=Order%20Inquiry%20-%20Downloaded%20Poster">
+                  inquire to buy
+                </a>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <div class="shop-image sticker-shape-07" style="background-image: url('./shop/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202026-02-07%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%209.49.53.png')"></div>
+              <div class="shop-copy">
+                <p class="shop-type">framed print</p>
+                <h2>Studio Cut 01</h2>
+                <p class="shop-description">
+                  A framed presentation print prepared as a display-ready edition.
+                </p>
+                <div class="shop-meta">
+                  <span>framed</span>
+                  <strong>$65</strong>
+                </div>
+                <a class="shop-link" href="mailto:jychoioioi@gmail.com?subject=Order%20Inquiry%20-%20Studio%20Cut%2001">
+                  inquire to buy
+                </a>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <div class="shop-image sticker-shape-08" style="background-image: url('./shop/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202026-02-07%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%209.50.05.png')"></div>
+              <div class="shop-copy">
+                <p class="shop-type">framed print</p>
+                <h2>Studio Cut 02</h2>
+                <p class="shop-description">
+                  A second display image in the same series, prepared for collecting as a pair.
+                </p>
+                <div class="shop-meta">
+                  <span>framed</span>
+                  <strong>$65</strong>
+                </div>
+                <a class="shop-link" href="mailto:jychoioioi@gmail.com?subject=Order%20Inquiry%20-%20Studio%20Cut%2002">
+                  inquire to buy
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <aside class="info-panel" id="info-panel" aria-hidden="true">
+      <div class="info-backdrop" data-close-info></div>
+      <div class="info-sheet">
+        <div class="info-head">
+          <p class="info-label">Info</p>
+          <button class="close-button" type="button" data-close-info aria-label="Close info">
+            close
+          </button>
+        </div>
+
+        <div class="info-body">
+          <p class="info-intro">Drawing Book</p>
+          <h2>Jinyoung Choi is an illustrator and self-publisher based in Seoul.</h2>
+          <p class="info-copy">
+            Her practice unfolds through drawing as a way of noticing, collecting fragments
+            from everyday life and subtly shifting their meanings. Often working with repetition
+            and accumulation, she creates images that hover between the ordinary and the imagined.
+          </p>
+          <p class="info-copy">
+            Through artist books, exhibitions, and collaborative projects, she is interested in
+            how drawings circulate and connect with people beyond fixed formats.
+          </p>
+          <p class="info-copy">
+            Her work expands through independent publishing and public-facing formats, building a
+            rhythm of making, sharing, and redistributing images over time.
+          </p>
+
+          <div class="info-links">
+            <a href="mailto:jychoioioi@gmail.com">jychoioioi@gmail.com</a>
+            <a href="https://instagram.com/jychoioioi" target="_blank" rel="noreferrer">
+              instagram @jychoioioi
+            </a>
+            <a href="./pdf/cv.pdf" target="_blank" rel="noreferrer">view cv</a>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <aside class="detail-panel" aria-hidden="true" data-detail-panel>
+      <div class="detail-backdrop" data-close-detail></div>
+      <div class="detail-shell">
+        <button class="detail-close" type="button" aria-label="Close artwork detail" data-close-detail>
+          close
+        </button>
+        <article class="detail-card">
+          <img class="detail-image" src="" alt="" data-detail-image />
+          <div class="detail-meta">
+            <div class="detail-tag">
+              <p class="detail-index" data-detail-index></p>
+              <h2 data-detail-title></h2>
+            </div>
+            <p class="detail-description" data-detail-description></p>
+            <div class="detail-actions">
+              <button class="detail-nav" type="button" data-detail-nav="prev">prev</button>
+              <button class="detail-nav" type="button" data-detail-nav="next">next</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </aside>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
